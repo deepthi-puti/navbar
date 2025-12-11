@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="./nav.css">
+</head>
+
+<body>
+    <nav>
+        <div class="div-main">
+
+            <img src="https://www.kotak.bank.in/content/dam/Kotak/svg-icons/navigation/kmbl-logo.svg" alt="" class="image">
+
+            <!-- MENU TOGGLE -->
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">
+                <ion-icon name="menu-outline"></ion-icon>
+            </label>
+
+            <!-- MOVE nav-links directly after the checkbox -->
+            <ul class="div-dir un-list nav-links">
+                <li><a href="">Personal <span><ion-icon name="caret-down-outline"></ion-icon></span></a></li>
+                <li><a href="">Business <span><ion-icon name="caret-down-outline"></ion-icon></span></a></li>
+                <li><a href="">NRI <span><ion-icon name="caret-down-outline"></ion-icon></span></a></li>
+                <li><a href="">About Us <span><ion-icon name="caret-down-outline"></ion-icon></span></a></li>
+                <li><a href="">Learn <span><ion-icon name="caret-down-outline"></ion-icon></span></a></li>
+                <li><a href="">Help <span><ion-icon name="caret-down-outline"></ion-icon></span></a></li>
+            </ul>
+
+            <!-- Search + Login -->
+            <div class="div-dir search-login">
+                <ion-icon name="search-outline"></ion-icon>
+
+                <div class="div-dir login">
+                    <ion-icon name="person-outline"></ion-icon>
+                    <h4>LOGIN</h4>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+</body>
+</html>

@@ -1,0 +1,73 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.div-main{
+    border: 2px solid;
+    display: flex;
+    justify-content: space-around;
+    font-size: x-large;
+    align-items: center;
+    color: black;
+}
+.image{
+    width: 80px;
+    height: 50px;
+}
+.div-dir{
+    display: flex;
+    gap: 30px;
+}
+.un-list{
+    list-style-type: none;
+}
+a{
+    color: black;
+    text-decoration-line: none;
+}
+.login{
+    border: 2px solid;
+    border-radius: 15px;
+    background-color: rgb(247, 100, 47);
+}
+span{
+    font-size: large;
+}
+.menu-icon {
+    display: none;
+    font-size: 35px;
+    cursor: pointer;
+}
+#menu-toggle {
+    display: none;
+}
+
+/* ----------- Modified breakpoint (600px → 680px) ------------ */
+@media screen and (max-width:680px) {
+
+    .menu-icon {
+        display: block;
+    }
+
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        gap: 20px;
+        background: white;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        padding: 20px 0;
+        border-top: 2px solid #ccc;
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .search-login {
+        margin-left: auto;
+    }
+}
